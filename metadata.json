@@ -1,0 +1,6 @@
+{
+  "name": "Smart Lady — Pakistani Ladies Footwear Atelier",
+  "description": "Luxury Pakistani ladies shoes e-commerce storefront featuring heels, bridal footwear, handcrafted khussas, flats, sandals, and sneakers by Sulman Ajmal in Gujranwala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
